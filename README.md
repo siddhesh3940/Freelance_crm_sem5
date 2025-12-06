@@ -65,6 +65,18 @@ freelance-crm/
 - **AI Assistant**: Get insights and suggestions
 - **Payment Processing**: Stripe integration for payments
 
+## 📸 Screenshots
+
+![Screenshot 1](screenshot/Screenshot%202025-12-06%20175329.png)
+
+![Screenshot 2](screenshot/Screenshot%202025-12-06%20175342.png)
+
+![Screenshot 3](screenshot/Screenshot%202025-12-06%20175440.png)
+
+![Screenshot 4](screenshot/Screenshot%202025-12-06%20175453.png)
+
+![Screenshot 5](screenshot/Screenshot%202025-12-06%20175511.png)
+
 ## 🚀 Deployment
 
 Deploy to Vercel with one click:
